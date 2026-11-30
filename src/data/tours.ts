@@ -21,7 +21,7 @@ const monthOrder: Record<string, number> = {
 };
 
 const getMonthOrder = (month: string): number => {
-  const firstMonth = month.split(/–|-/)[0].trim();
+  const firstMonth = month.split(/-/)[0].trim();
   return monthOrder[firstMonth] ?? 99;
 };
 
@@ -118,7 +118,7 @@ const rawTours: Tour[] = [
     month: "July",
     season: "Summer",
     location: "Northern Ontario, 2.5 Hours North of Toronto",
-    duration: "2–6 Days",
+    duration: "2-6 Days",
     difficulty: "All Levels",
     groupSize: "Maximum 4 Photographers",
     highlights: [
@@ -144,7 +144,7 @@ const rawTours: Tour[] = [
     whyPhotograph: {
       title: "Why July Is the Best Time for Loon Photography",
       content:
-        "July offers calm lake conditions with stunning morning mist, creating ethereal backdrops for loon photography. The chicks are small enough to ride on their parents' backs — a fleeting behaviour that typically lasts only 2–3 weeks. The long daylight hours of the Canadian summer provide extended golden-hour windows at both dawn and dusk, perfect for low-light photography. Loons are also most vocal during breeding season, giving you the chance to capture dramatic yodelling and wailing postures. Different lakes offer varied water colours and reflections, ensuring each session produces unique compositions.",
+        "July offers calm lake conditions with stunning morning mist, creating ethereal backdrops for loon photography. The chicks are small enough to ride on their parents' backs — a fleeting behaviour that typically lasts only 2-3 weeks. The long daylight hours of the Canadian summer provide extended golden-hour windows at both dawn and dusk, perfect for low-light photography. Loons are also most vocal during breeding season, giving you the chance to capture dramatic yodelling and wailing postures. Different lakes offer varied water colours and reflections, ensuring each session produces unique compositions.",
     },
     whatToExpect: {
       title: "What to Expect on This Loon Photography Tour",
@@ -152,7 +152,7 @@ const rawTours: Tour[] = [
         "Each day begins with an early morning session on the water, timed for the best light. You'll photograph from a purpose-built boat with a flat floor, low sides, and comfortable swivel seats that drop down to position your lens just 16 inches from the water surface — perfect for dramatic eye-level loon portraits. A quiet electric trolling motor gets you in close without disturbing the birds, while an outboard gets you to each lake quickly. Your certified captain, guide, and instructor is with you at all times, offering personalized tips and calling out approaching wildlife. Midday is free to download images, explore Algonquin's trails for moose and boreal birds like grey jays and spruce grouse, or simply relax. Then it's back on the water for an evening session to capture loons in warm golden light.",
     },
     gearTips: [
-      "300–600mm telephoto lens (500mm recommended for frame-filling loon portraits)",
+      "300-600mm telephoto lens (500mm recommended for frame-filling loon portraits)",
       "Fast lens (f/4 or wider) for dawn and dusk low-light conditions",
       "Waterproof camera bag or dry bag for boat photography",
       "Polarizing filter for cutting water reflections and boosting colour",
@@ -177,9 +177,9 @@ const rawTours: Tour[] = [
     paymentPolicy:
       "A non-refundable 50% deposit plus 13% Ontario sales tax is required to reserve your spot. Balance in full is due 2 months prior to the workshop start date. We accept PayPal or E-transfers. Travel insurance and health insurance are highly recommended.",
     faqs: [
-      { question: "When is the best time for loon photography in Ontario?", answer: "July is the peak month for loon photography tours in Northern Ontario. Loon chicks have recently hatched and still ride on their parents' backs — a fleeting behaviour that lasts only 2–3 weeks." },
+      { question: "When is the best time for loon photography in Ontario?", answer: "July is the peak month for loon photography tours in Northern Ontario. Loon chicks have recently hatched and still ride on their parents' backs — a fleeting behaviour that lasts only 2-3 weeks." },
       { question: "How many photographers are on each loon photography tour?", answer: "A maximum of 4 photographers per boat, ensuring everyone gets a prime shooting position 16 inches above the water." },
-      { question: "What lens is best for photographing loons?", answer: "A 300–600mm telephoto lens is ideal, with 500mm being our most recommended focal length for frame-filling loon and chick portraits." },
+      { question: "What lens is best for photographing loons?", answer: "A 300-600mm telephoto lens is ideal, with 500mm being our most recommended focal length for frame-filling loon and chick portraits." },
       { question: "Do I need photography experience to join?", answer: "No. Our loon photography workshops welcome all skill levels, from beginners to advanced photographers, with personalised instruction throughout." },
       { question: "Where do the loon photography tours take place?", answer: "On pristine lakes in Northern Ontario, roughly 2.5 hours north of Toronto, with access to 9 different lakes and 11 monitored nesting pairs." },
     ],
@@ -197,7 +197,7 @@ const rawTours: Tour[] = [
     month: "June",
     season: "Early Summer",
     location: "Algonquin Provincial Park, Ontario",
-    duration: "3–6 Days",
+    duration: "3-6 Days",
     difficulty: "All Levels",
     groupSize: "Maximum 4 Photographers",
     highlights: [
@@ -233,7 +233,7 @@ const rawTours: Tour[] = [
         "You'll meet your certified captain and guide at a location in Algonquin Park and head out on the water for early morning light. The wide-bottomed boat with a flat floor and comfortable swivel seats mounted on the centreline keeps everything stable and shake-free — perfect for sharp images with your monopod or tripod. Your guide uses oars, a push pole, or a silent electric motor to slip in close to wildlife without disturbance. A light breakfast is served aboard around 8 am. Photography tips and camera settings are shared throughout whenever the moment allows. Note: biting insects (mosquitoes, black flies, deer flies) can be intense in June — come prepared with bug spray, a head net, and light long-sleeved clothing.",
     },
     gearTips: [
-      "70–200mm and 100–400mm zoom lenses for versatility with moose and eagles",
+      "70-200mm and 100-400mm zoom lenses for versatility with moose and eagles",
       "Wide-angle lens for landscape-wildlife combinations on the water",
       "Monopod or tripod for sharp images from the stable boat platform",
       "Rain coat and pants — weather can change quickly in Algonquin",
@@ -241,11 +241,11 @@ const rawTours: Tour[] = [
       "Layered clothing — temperatures range from 20°C to as low as -3°C",
     ],
     pricing: [
-      { label: "3-Day Algonquin Wildlife by Boat", price: "$1,500.00", dates: "June 4–6, 2027", availability: "Full" },
-      { label: "3-Day Algonquin Wildlife by Boat", price: "$1,500.00", dates: "June 7–9, 2027", availability: "Full" },
-      { label: "3-Day Algonquin Wildlife by Boat", price: "$1,500.00", dates: "June 10–12, 2027", availability: "Full" },
-      { label: "3-Day Algonquin Wildlife by Boat", price: "$1,500.00", dates: "June 13–15, 2027", availability: "Full" },
-      { label: "3-Day Algonquin Wildlife by Boat", price: "$1,500.00", dates: "June 16–18, 2027", availability: "2 Spots Available" },
+      { label: "3-Day Algonquin Wildlife by Boat", price: "$1,500.00", dates: "June 4-6, 2027", availability: "Full" },
+      { label: "3-Day Algonquin Wildlife by Boat", price: "$1,500.00", dates: "June 7-9, 2027", availability: "Full" },
+      { label: "3-Day Algonquin Wildlife by Boat", price: "$1,500.00", dates: "June 10-12, 2027", availability: "Full" },
+      { label: "3-Day Algonquin Wildlife by Boat", price: "$1,500.00", dates: "June 13-15, 2027", availability: "Full" },
+      { label: "3-Day Algonquin Wildlife by Boat", price: "$1,500.00", dates: "June 16-18, 2027", availability: "2 Spots Available" },
     ],
     priceIncludes: [
       "Light breakfast — yogurt, fruit juice, fruit cup, chilled water, and granola bar",
@@ -261,9 +261,9 @@ const rawTours: Tour[] = [
       "A non-refundable 50% deposit plus 13% Ontario tax is required to reserve your spot. Balance in full is due 2 months before the tour start date. We accept PayPal or E-transfers. Travel insurance and health insurance are highly recommended.",
     faqs: [
       { question: "When is the best time for moose photography in Algonquin Park?", answer: "June is the prime month. Moose feed extensively on aquatic vegetation in Algonquin's lakes and wetlands, often submerging their heads in the shallows just metres from the boat." },
-      { question: "How close do you get to the moose?", answer: "Often within 20–30 metres. A silent electric motor and push pole allow our purpose-built boat to approach feeding moose without disturbing them." },
+      { question: "How close do you get to the moose?", answer: "Often within 20-30 metres. A silent electric motor and push pole allow our purpose-built boat to approach feeding moose without disturbing them." },
       { question: "Besides moose, what other wildlife can I photograph?", answer: "Bald eagles, common loons in territorial display, otters, beavers, mergansers, and a variety of boreal birds and waterfowl." },
-      { question: "What lenses do I need for Algonquin wildlife photography?", answer: "A 70–200mm and a 100–400mm cover most situations. A wide-angle is useful for landscape-wildlife combinations on the water." },
+      { question: "What lenses do I need for Algonquin wildlife photography?", answer: "A 70-200mm and a 100-400mm cover most situations. A wide-angle is useful for landscape-wildlife combinations on the water." },
       { question: "Are biting insects a problem in June?", answer: "Yes. Mosquitoes, black flies, and deer flies can be intense — bring bug spray, a head net, and light long-sleeved clothing." },
     ],
   },
@@ -277,11 +277,11 @@ const rawTours: Tour[] = [
     h1: "Polar Bear Photography Tours in Churchill, Manitoba",
     seoTitle: "Churchill Polar Bear Photography Tours | Silver Bear Photo Tours",
     seoDescription: "Ground-level polar bear photography tours in Churchill, Manitoba. Small groups of 5 with a licensed Arctic guide — polar bears, arctic fox, snowy owls and northern lights in October and November.",
-    month: "October – November",
+    month: "October - November",
     season: "Late Autumn",
     location: "Churchill, Manitoba — Polar Bear Capital of the World",
-    duration: "5–8 Days",
-    difficulty: "Intermediate–Advanced",
+    duration: "5-8 Days",
+    difficulty: "Intermediate-Advanced",
     groupSize: "5 Photographers",
     highlights: [
       "Photograph polar bears at ground level — eye to eye with the Arctic's apex predator",
@@ -323,7 +323,7 @@ const rawTours: Tour[] = [
     ],
 
     gearTips: [
-      "300–600mm telephoto lens — your most-used focal range for Arctic wildlife",
+      "300-600mm telephoto lens — your most-used focal range for Arctic wildlife",
       "Wide-angle lens for landscapes and northern lights photography",
       "Two camera bodies recommended for quick lens changes in the field",
       "Sturdy tripod for stability in wind and low-light conditions",
@@ -331,14 +331,14 @@ const rawTours: Tour[] = [
       "Insulated boots, warm winter coat, insulated over-pants, large warm mitts, thin gloves for camera buttons, warm hat, and wool socks (temps range from +2°C to -20°C)",
     ],
     pricing: [
-      { label: "5-Day Polar Bear Tour", price: "$5,100 CAD / $3,655 USD", dates: "Oct 7–11, 2027", availability: "Available", note: "4 nights accommodation • 4 days of photography (3 full days + 2 half days)" },
-      { label: "5-Day Polar Bear Tour", price: "$5,100 CAD / $3,655 USD", dates: "Oct 14–18, 2027", availability: "Available", note: "4 nights accommodation • 4 days of photography (3 full days + 2 half days)" },
-      { label: "6-Day Polar Bear Tour", price: "$6,200 CAD / $4,460 USD", dates: "Oct 18–23, 2027", availability: "Available", note: "5 nights accommodation • 5 days of photography (4 full days + 2 half days)" },
-      { label: "6-Day Polar Bear Tour", price: "$6,200 CAD / $4,460 USD", dates: "Oct 23–28, 2027", availability: "Available", note: "5 nights accommodation • 5 days of photography (4 full days + 2 half days)" },
-      { label: "7-Day Polar Bear Tour", price: "$7,500 CAD / $5,260 USD", dates: "Oct 28–Nov 3, 2027", availability: "Available", note: "6 nights accommodation • 6 days of photography (5 full days + 2 half days)" },
-      { label: "8-Day Polar Bear Tour", price: "$8,500 CAD / $6,200 USD", dates: "Nov 3–10, 2027", availability: "Available", note: "7 nights accommodation • 7 days of photography (6 full days + 2 half days)" },
-      { label: "8-Day Polar Bear Tour", price: "$8,500 CAD / $6,200 USD", dates: "Nov 10–17, 2027", availability: "Available", note: "7 nights accommodation • 7 days of photography (6 full days + 2 half days)" },
-      { label: "8-Day Polar Bear Tour", price: "$8,500 CAD / $6,200 USD", dates: "Nov 17–24, 2027", availability: "Available", note: "7 nights accommodation • 7 days of photography (6 full days + 2 half days)" },
+      { label: "5-Day Polar Bear Tour", price: "$5,100 CAD / $3,655 USD", dates: "Oct 7-11, 2027", availability: "Available", note: "4 nights accommodation • 4 days of photography (3 full days + 2 half days)" },
+      { label: "5-Day Polar Bear Tour", price: "$5,100 CAD / $3,655 USD", dates: "Oct 14-18, 2027", availability: "Available", note: "4 nights accommodation • 4 days of photography (3 full days + 2 half days)" },
+      { label: "6-Day Polar Bear Tour", price: "$6,200 CAD / $4,460 USD", dates: "Oct 18-23, 2027", availability: "Available", note: "5 nights accommodation • 5 days of photography (4 full days + 2 half days)" },
+      { label: "6-Day Polar Bear Tour", price: "$6,200 CAD / $4,460 USD", dates: "Oct 23-28, 2027", availability: "Available", note: "5 nights accommodation • 5 days of photography (4 full days + 2 half days)" },
+      { label: "7-Day Polar Bear Tour", price: "$7,500 CAD / $5,260 USD", dates: "Oct 28-Nov 3, 2027", availability: "Available", note: "6 nights accommodation • 6 days of photography (5 full days + 2 half days)" },
+      { label: "8-Day Polar Bear Tour", price: "$8,500 CAD / $6,200 USD", dates: "Nov 3-10, 2027", availability: "Available", note: "7 nights accommodation • 7 days of photography (6 full days + 2 half days)" },
+      { label: "8-Day Polar Bear Tour", price: "$8,500 CAD / $6,200 USD", dates: "Nov 10-17, 2027", availability: "Available", note: "7 nights accommodation • 7 days of photography (6 full days + 2 half days)" },
+      { label: "8-Day Polar Bear Tour", price: "$8,500 CAD / $6,200 USD", dates: "Nov 17-24, 2027", availability: "Available", note: "7 nights accommodation • 7 days of photography (6 full days + 2 half days)" },
     ],
     priceIncludes: [
       "Private lodge room with 3-piece bath, refrigerator, and individual thermostat",
@@ -414,7 +414,7 @@ const rawTours: Tour[] = [
       { question: "How many photographers are in the group?", answer: "Just 5 photographers, ensuring every guest has door access in our 4×4 van for quick exits and re-entry, plus freedom to choose the best angles." },
       { question: "Is it safe to photograph polar bears at ground level?", answer: "Yes, with a licensed Manitoba guide carrying full WMA permits and 15 years of polar bear field experience reading bear patterns and behaviour." },
       { question: "What other Arctic wildlife might I photograph?", answer: "Arctic fox, red fox, cross fox, silver fox, arctic hare, ptarmigan, ermine, snowy owls, wolves, gyrfalcons, and the northern lights when skies are clear." },
-      { question: "What gear do I need for Churchill polar bear photography?", answer: "A 300–600mm telephoto, a wide-angle for landscapes and northern lights, two camera bodies, a sturdy tripod, extra batteries, and serious cold-weather clothing for temperatures down to -20°C." },
+      { question: "What gear do I need for Churchill polar bear photography?", answer: "A 300-600mm telephoto, a wide-angle for landscapes and northern lights, two camera bodies, a sturdy tripod, extra batteries, and serious cold-weather clothing for temperatures down to -20°C." },
       { question: "Is this a polar bear photography workshop or a sightseeing tour?", answer: "This is a true photography workshop, not a sightseeing trip. Your licensed guide gives in-field instruction on camera settings, composition, exposure for snow and Arctic light, telephoto technique, and ethical wildlife viewing throughout each session." },
       { question: "How do I book this Churchill polar bear photography tour?", answer: "Reach out through our contact page to check current availability for October and November departures. A non-refundable $2,000 CAD deposit secures your spot, with the balance due 90 days before departure." },
       { question: "What fitness level is required?", answer: "Low-to-medium fitness. You'll take very short walks in snow less than a foot deep, with possible icy conditions. Bathroom breaks are available throughout the day." },
@@ -430,10 +430,10 @@ const rawTours: Tour[] = [
     seoTitle: "Waterfowl & Swan Photography Workshops, Ontario",
     seoDescription: "Low-angle waterfowl and swan photography workshops in southern Ontario. Diving ducks, fighting swans, osprey, terns and cygnets from a custom photo boat.",
     image: waterfowlImg,
-    month: "April – May",
+    month: "April - May",
     season: "Spring",
     location: "Southern Ontario, Lake Ontario",
-    duration: "2–4 Days",
+    duration: "2-4 Days",
     difficulty: "All Levels",
     groupSize: "Maximum 4 Photographers",
     highlights: [
@@ -450,12 +450,12 @@ const rawTours: Tour[] = [
       { label: "Mute Swan", value: "Introduced from Europe, known for dramatic fights and displays" },
       { label: "Long-tailed Duck", value: "Can dive over 60 m deep — one of the deepest diving ducks" },
       { label: "Osprey", value: "Dives feet-first to catch fish from up to 40 m above water" },
-      { label: "Cygnet Window", value: "Cygnets ride on parents' backs for only 2–3 weeks" },
+      { label: "Cygnet Window", value: "Cygnets ride on parents' backs for only 2-3 weeks" },
     ],
     migrationInfo: {
       title: "Spring Migration & Seasonal Waterfowl Behaviour",
       content:
-        "Ontario sits along the Atlantic and Mississippi flyways, two of the four major migratory bird routes in North America. Each spring, large congregations of ducks, swans, and terns move into southern Ontario's waters. The late April workshop offers the peak of diving ducks, fighting swans in full territorial display, early terns, and osprey building nests. By late May, swan cygnets have hatched and are small enough to ride on their parents' backs — a tender behaviour lasting only 2–3 weeks. Ontario hosts both resident mute swans and native trumpeter swans, which were nearly extinct by the 1900s but have been successfully reintroduced.",
+        "Ontario sits along the Atlantic and Mississippi flyways, two of the four major migratory bird routes in North America. Each spring, large congregations of ducks, swans, and terns move into southern Ontario's waters. The late April workshop offers the peak of diving ducks, fighting swans in full territorial display, early terns, and osprey building nests. By late May, swan cygnets have hatched and are small enough to ride on their parents' backs — a tender behaviour lasting only 2-3 weeks. Ontario hosts both resident mute swans and native trumpeter swans, which were nearly extinct by the 1900s but have been successfully reintroduced.",
     },
     whyPhotograph: {
       title: "Two Seasons, Two Experiences — Both Extraordinary",
@@ -468,8 +468,8 @@ const rawTours: Tour[] = [
         "Meet at the hotel just before sunrise and head to the dock. You'll photograph from a custom-built boat specifically designed for low-angle waterfowl and swan photography in absolute comfort, with perfect sun angles and clean backgrounds. Morning sessions run until the light becomes too harsh, then midday is yours — download images or explore the beaches of Lake Ontario. Afternoons and evenings bring a second session in warm golden light. Your guide provides personalized instruction on flight photography, fine-art techniques, and camera setup throughout.",
     },
     gearTips: [
-      "100–400mm or 200–600mm zoom lens for flight photography versatility",
-      "70–200mm f/2.8 for intimate swan and cygnet portraits with shallow depth of field",
+      "100-400mm or 200-600mm zoom lens for flight photography versatility",
+      "70-200mm f/2.8 for intimate swan and cygnet portraits with shallow depth of field",
       "Fast lens (f/4 or wider) for freezing wing motion in early light",
       "Fast memory cards for continuous burst shooting during flight sequences",
       "Polarizing filter for cutting glare on the water surface",
@@ -494,7 +494,7 @@ const rawTours: Tour[] = [
       { question: "When is the best time for swan photography in Ontario?", answer: "Late April for dramatic swan fights, mating displays, diving ducks, and osprey nest building. Late May for swan cygnets riding on parents' backs and terns in flight." },
       { question: "What's the difference between the two workshop dates?", answer: "Late April is action-driven — fighting swans, diving ducks, osprey. Late May is tender and intimate — cygnets, fine-art family portraits, terns dragging bills through water." },
       { question: "Can I photograph both swans and osprey on the same workshop?", answer: "Yes. Both workshop dates regularly include osprey hunting, carrying fish, and building or attending nests, alongside the swan and waterfowl photography." },
-      { question: "What lens is best for waterfowl photography?", answer: "A 100–400mm or 200–600mm zoom for flight and wider scenes, plus a 70–200mm f/2.8 for intimate cygnet portraits with shallow depth of field." },
+      { question: "What lens is best for waterfowl photography?", answer: "A 100-400mm or 200-600mm zoom for flight and wider scenes, plus a 70-200mm f/2.8 for intimate cygnet portraits with shallow depth of field." },
     ],
   },
   {
@@ -546,7 +546,7 @@ const rawTours: Tour[] = [
         "You'll meet your certified captain and guide at a location in Algonquin Park and head out on the water for early morning light. The wide-bottomed boat with a flat floor and comfortable swivel seats mounted on the centreline keeps everything stable and shake-free — perfect for sharp moose images with your monopod or tripod. Your guide uses oars, a push pole, or a silent electric motor to slip in close to feeding moose without disturbance. A light breakfast is served aboard around 8 am. Photography tips and camera settings are shared throughout. This is a seven-hour tour. Lunch is not included. Note: biting insects (mosquitoes, black flies, deer flies) can be intense in June — come prepared with bug spray, a head net, and light long-sleeved clothing.",
     },
     gearTips: [
-      "100–400mm and 70–200mm zoom lenses for versatile moose framing on the water",
+      "100-400mm and 70-200mm zoom lenses for versatile moose framing on the water",
       "Wide-angle lens for moose-in-landscape compositions with Algonquin's boreal backdrop",
       "Monopod or tripod for sharp images from the stable boat platform",
       "Rain coat and pants — weather can change quickly in Algonquin",
@@ -555,7 +555,7 @@ const rawTours: Tour[] = [
     ],
     pricing: [
       { label: "3-Day Moose Photography by Boat", price: "$1,500.00", dates: "June 2027", availability: "Full" },
-      { label: "3-Day Moose Photography by Boat", price: "$1,500.00", dates: "June 16–18, 2027", availability: "Spots Available" },
+      { label: "3-Day Moose Photography by Boat", price: "$1,500.00", dates: "June 16-18, 2027", availability: "Spots Available" },
     ],
     priceIncludes: [
       "Light breakfast — yogurt, fruit juice, chilled water, and granola bar",
@@ -572,9 +572,9 @@ const rawTours: Tour[] = [
       "A non-refundable 50% deposit plus 13% Ontario tax is required to reserve your spot. Balance in full is due 2 months before the tour start date. We accept PayPal or E-transfers. Travel insurance and health insurance are highly recommended.",
     faqs: [
       { question: "When is the best time for moose photography in Algonquin Park?", answer: "June is the prime month for moose photography tours in Algonquin. Moose feed extensively on aquatic vegetation in the park's lakes and wetlands, often submerging their heads in the shallows just metres from the boat." },
-      { question: "How close do you get to the moose?", answer: "Often within 20–30 metres. A silent electric motor, oars, and push pole let our purpose-built boat approach feeding moose at water level without disturbing them." },
+      { question: "How close do you get to the moose?", answer: "Often within 20-30 metres. A silent electric motor, oars, and push pole let our purpose-built boat approach feeding moose at water level without disturbing them." },
       { question: "How many photographers are on each moose tour?", answer: "A maximum of 4 photographers per boat, with comfortable swivel seats on the centreline for shake-free shooting." },
-      { question: "What lens is best for photographing moose?", answer: "A 100–400mm zoom covers most situations. A 70–200mm is great for moose with their boreal-forest surroundings, and a wide-angle works for landscape-wildlife compositions." },
+      { question: "What lens is best for photographing moose?", answer: "A 100-400mm zoom covers most situations. A 70-200mm is great for moose with their boreal-forest surroundings, and a wide-angle works for landscape-wildlife compositions." },
       { question: "Where in Canada can I photograph moose?", answer: "Algonquin Provincial Park in Ontario hosts roughly 3,000 moose and is one of the most reliable and accessible places in Canada to photograph them — especially from a boat in June." },
       { question: "Is this a true moose photography workshop or a moose-watching tour?", answer: "It's a wildlife photography workshop first. The boat, group size, schedule, and instruction are all built around photographers, with in-field guidance on camera settings, telephoto technique, and composition for moose in marsh and wetland scenes." },
       { question: "Why photograph moose from a boat instead of from shore?", answer: "Boat-based moose photography puts the camera at water level, where feeding moose are most engaged with their surroundings — letting you capture moose reflections, moose in lily pads, and misty-lake compositions that are essentially impossible from shore." },

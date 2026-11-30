@@ -324,6 +324,7 @@ const TourDetail = () => {
                       <p className="text-xs text-muted-foreground mb-3 leading-relaxed">{p.note}</p>
                     )}
                   </div>
+                  {(p.availability.toLowerCase() === "full" || /\d/.test(p.availability)) && (
                   <span className={`mt-4 inline-block self-start text-xs font-medium tracking-wider uppercase px-3 py-1 rounded-full ${
                     p.availability.toLowerCase() === "full"
                       ? "bg-destructive/10 text-destructive"
@@ -333,6 +334,7 @@ const TourDetail = () => {
                   }`}>
                     {p.availability}
                   </span>
+                  )}
                 </SpotlightCard>
               ))}
             </div>

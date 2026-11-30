@@ -10,8 +10,8 @@ const SITE_URL = "https://silverbearphototours.com";
 
 const qualifications = [
   "Captain's License",
-  "St. John's Ambulance – First Aid",
-  "MED A3 – Marine First Aid",
+  "St. John's Ambulance - First Aid",
+  "MED A3 - Marine First Aid",
 ];
 
 const AboutPage = () => {

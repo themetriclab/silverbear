@@ -60,11 +60,11 @@ const AboutSection = () => {
                 </li>
                 <li className="flex items-center gap-2">
                   <div className="w-1.5 h-1.5 rounded-full bg-primary" />
-                  St. John's Ambulance – First Aid
+                  St. John's Ambulance - First Aid
                 </li>
                 <li className="flex items-center gap-2">
                   <div className="w-1.5 h-1.5 rounded-full bg-primary" />
-                  MED A3 – Marine First Aid
+                  MED A3 - Marine First Aid
                 </li>
               </ul>
             </div>
