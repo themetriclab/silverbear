@@ -324,14 +324,8 @@ const TourDetail = () => {
                       <p className="text-sm text-muted-foreground mb-3 leading-relaxed">{p.note}</p>
                     )}
                   </div>
-                  {(p.availability.toLowerCase() === "full" || /\d/.test(p.availability)) && (
-                  <span className={`mt-4 inline-block self-start text-sm font-medium tracking-wider uppercase px-3 py-1 rounded-full ${
-                    p.availability.toLowerCase() === "full"
-                      ? "bg-destructive/10 text-destructive"
-                      : p.availability.toLowerCase().includes("1 spot")
-                        ? "bg-destructive/20 text-destructive border border-destructive/30"
-                        : "bg-primary/10 text-primary"
-                  }`}>
+                  {p.availability.toLowerCase() === "full" && (
+                  <span className="mt-4 inline-block self-start text-sm font-medium tracking-wider uppercase px-3 py-1 rounded-full bg-destructive/10 text-destructive">
                     {p.availability}
                   </span>
                   )}
