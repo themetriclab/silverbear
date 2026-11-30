@@ -331,6 +331,7 @@ const rawTours: Tour[] = [
       "Insulated boots, warm winter coat, insulated over-pants, large warm mitts, thin gloves for camera buttons, warm hat, and wool socks (temps range from +2°C to -20°C)",
     ],
     pricing: [
+      { label: "5-Day Polar Bear Tour", price: "$5,100 CAD / $3,655 USD", dates: "Oct 7–11, 2027", availability: "Available", note: "4 nights accommodation • 4 days of photography (3 full days + 2 half days)" },
       { label: "5-Day Polar Bear Tour", price: "$5,100 CAD / $3,655 USD", dates: "Oct 14–18, 2027", availability: "Available", note: "4 nights accommodation • 4 days of photography (3 full days + 2 half days)" },
       { label: "6-Day Polar Bear Tour", price: "$6,200 CAD / $4,460 USD", dates: "Oct 18–23, 2027", availability: "Available", note: "5 nights accommodation • 5 days of photography (4 full days + 2 half days)" },
       { label: "6-Day Polar Bear Tour", price: "$6,200 CAD / $4,460 USD", dates: "Oct 23–28, 2027", availability: "Available", note: "5 nights accommodation • 5 days of photography (4 full days + 2 half days)" },
