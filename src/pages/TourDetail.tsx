@@ -315,7 +315,15 @@ const TourDetail = () => {
                       </div>
                     </div>
                     <p className="text-base font-medium text-foreground mb-2">{p.label}</p>
-                    <p className="text-[1.7rem] leading-tight font-display font-bold text-primary mb-2">{p.price}</p>
+                    <p className="text-[1.7rem] leading-tight font-display font-bold text-primary mb-2">
+                      {p.price.split(/\b(CAD|USD)\b/).map((part, index) =>
+                        part === "CAD" || part === "USD" ? (
+                          <span key={index} className="text-sm font-body font-semibold">{part}</span>
+                        ) : (
+                          <span key={index}>{part}</span>
+                        )
+                      )}
+                    </p>
                     <div className="flex items-center gap-2 mb-3">
                       <Calendar size={16} className="text-muted-foreground" />
                       <p className="text-base font-semibold text-foreground">{p.dates}</p>
