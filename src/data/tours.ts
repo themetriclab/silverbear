@@ -159,8 +159,8 @@ const rawTours: Tour[] = [
       "Beanbag or gimbal head for stable shooting from the boat",
     ],
     pricing: [
-      { label: "3-Day Loons & Chicks Workshop", price: "$1,470.00", dates: "July 2026", availability: "Full" },
-      { label: "2-Day Loons & Chicks Workshop", price: "$980.00", dates: "July 2026", availability: "Full" },
+      { label: "3-Day Loons & Chicks Workshop", price: "$1,470.00 Canadian", dates: "July 2026", availability: "Full" },
+      { label: "2-Day Loons & Chicks Workshop", price: "$980.00 Canadian", dates: "July 2026", availability: "Full" },
     ],
     priceIncludes: [
       "Pick up and drop off at the hotel",
@@ -241,11 +241,11 @@ const rawTours: Tour[] = [
       "Layered clothing — temperatures range from 20°C to as low as -3°C",
     ],
     pricing: [
-      { label: "3-Day Algonquin Wildlife by Boat", price: "$1,500.00", dates: "June 4-6, 2027", availability: "Full" },
-      { label: "3-Day Algonquin Wildlife by Boat", price: "$1,500.00", dates: "June 7-9, 2027", availability: "Full" },
-      { label: "3-Day Algonquin Wildlife by Boat", price: "$1,500.00", dates: "June 10-12, 2027", availability: "Full" },
-      { label: "3-Day Algonquin Wildlife by Boat", price: "$1,500.00", dates: "June 13-15, 2027", availability: "Full" },
-      { label: "3-Day Algonquin Wildlife by Boat", price: "$1,500.00", dates: "June 16-18, 2027", availability: "2 Spots Available" },
+      { label: "3-Day Algonquin Wildlife by Boat", price: "$1,500.00 Canadian", dates: "June 4-6, 2027", availability: "Full" },
+      { label: "3-Day Algonquin Wildlife by Boat", price: "$1,500.00 Canadian", dates: "June 7-9, 2027", availability: "Full" },
+      { label: "3-Day Algonquin Wildlife by Boat", price: "$1,500.00 Canadian", dates: "June 10-12, 2027", availability: "Full" },
+      { label: "3-Day Algonquin Wildlife by Boat", price: "$1,500.00 Canadian", dates: "June 13-15, 2027", availability: "Full" },
+      { label: "3-Day Algonquin Wildlife by Boat", price: "$1,500.00 Canadian", dates: "June 16-18, 2027", availability: "2 Spots Available" },
     ],
     priceIncludes: [
       "Light breakfast — yogurt, fruit juice, fruit cup, chilled water, and granola bar",
@@ -331,14 +331,14 @@ const rawTours: Tour[] = [
       "Insulated boots, warm winter coat, insulated over-pants, large warm mitts, thin gloves for camera buttons, warm hat, and wool socks (temps range from +2°C to -20°C)",
     ],
     pricing: [
-      { label: "5-Day Polar Bear Tour", price: "$5,100 CAD / $3,655 USD", dates: "Oct 7-11, 2027", availability: "Available", note: "4 nights accommodation • 4 days of photography (3 full days + 2 half days)" },
-      { label: "5-Day Polar Bear Tour", price: "$5,100 CAD / $3,655 USD", dates: "Oct 14-18, 2027", availability: "Available", note: "4 nights accommodation • 4 days of photography (3 full days + 2 half days)" },
-      { label: "6-Day Polar Bear Tour", price: "$6,200 CAD / $4,460 USD", dates: "Oct 18-23, 2027", availability: "Available", note: "5 nights accommodation • 5 days of photography (4 full days + 2 half days)" },
-      { label: "6-Day Polar Bear Tour", price: "$6,200 CAD / $4,460 USD", dates: "Oct 23-28, 2027", availability: "Available", note: "5 nights accommodation • 5 days of photography (4 full days + 2 half days)" },
-      { label: "7-Day Polar Bear Tour", price: "$7,500 CAD / $5,260 USD", dates: "Oct 28-Nov 3, 2027", availability: "Available", note: "6 nights accommodation • 6 days of photography (5 full days + 2 half days)" },
-      { label: "8-Day Polar Bear Tour", price: "$8,500 CAD / $6,200 USD", dates: "Nov 3-10, 2027", availability: "Available", note: "7 nights accommodation • 7 days of photography (6 full days + 2 half days)" },
-      { label: "8-Day Polar Bear Tour", price: "$8,500 CAD / $6,200 USD", dates: "Nov 10-17, 2027", availability: "Available", note: "7 nights accommodation • 7 days of photography (6 full days + 2 half days)" },
-      { label: "8-Day Polar Bear Tour", price: "$8,500 CAD / $6,200 USD", dates: "Nov 17-24, 2027", availability: "Available", note: "7 nights accommodation • 7 days of photography (6 full days + 2 half days)" },
+      { label: "5-Day Polar Bear Tour", price: "$5,100 Canadian / $3,655 USD", dates: "Oct 7-11, 2027", availability: "Available", note: "4 nights accommodation • 4 days of photography (3 full days + 2 half days)" },
+      { label: "5-Day Polar Bear Tour", price: "$5,100 Canadian / $3,655 USD", dates: "Oct 14-18, 2027", availability: "Available", note: "4 nights accommodation • 4 days of photography (3 full days + 2 half days)" },
+      { label: "6-Day Polar Bear Tour", price: "$6,200 Canadian / $4,460 USD", dates: "Oct 18-23, 2027", availability: "Available", note: "5 nights accommodation • 5 days of photography (4 full days + 2 half days)" },
+      { label: "6-Day Polar Bear Tour", price: "$6,200 Canadian / $4,460 USD", dates: "Oct 23-28, 2027", availability: "Available", note: "5 nights accommodation • 5 days of photography (4 full days + 2 half days)" },
+      { label: "7-Day Polar Bear Tour", price: "$7,500 Canadian / $5,260 USD", dates: "Oct 28-Nov 3, 2027", availability: "Available", note: "6 nights accommodation • 6 days of photography (5 full days + 2 half days)" },
+      { label: "8-Day Polar Bear Tour", price: "$8,500 Canadian / $6,200 USD", dates: "Nov 3-10, 2027", availability: "Available", note: "7 nights accommodation • 7 days of photography (6 full days + 2 half days)" },
+      { label: "8-Day Polar Bear Tour", price: "$8,500 Canadian / $6,200 USD", dates: "Nov 10-17, 2027", availability: "Available", note: "7 nights accommodation • 7 days of photography (6 full days + 2 half days)" },
+      { label: "8-Day Polar Bear Tour", price: "$8,500 Canadian / $6,200 USD", dates: "Nov 17-24, 2027", availability: "Available", note: "7 nights accommodation • 7 days of photography (6 full days + 2 half days)" },
     ],
     priceIncludes: [
       "Private lodge room with 3-piece bath, refrigerator, and individual thermostat",
@@ -360,38 +360,38 @@ const rawTours: Tour[] = [
       {
         label: "5-Day Trip",
         items: [
-          "$2,000 CAD deposit required at time of booking",
+          "$2,000 Canadian deposit required at time of booking",
           "Remaining amount due 90 days prior to departure date",
-          "Single occupancy available for $800 CAD plus 5% Manitoba tax",
+          "Single occupancy available for $800 Canadian plus 5% Manitoba tax",
         ],
       },
       {
         label: "6-Day Trip",
         items: [
-          "$2,000 CAD deposit required at time of booking",
+          "$2,000 Canadian deposit required at time of booking",
           "Remaining amount due 90 days prior to departure date",
-          "Single occupancy available for $950 CAD plus 5% Manitoba tax",
+          "Single occupancy available for $950 Canadian plus 5% Manitoba tax",
         ],
       },
       {
         label: "7-Day Trip",
         items: [
-          "$2,000 CAD deposit required at time of booking",
+          "$2,000 Canadian deposit required at time of booking",
           "Remaining amount due 90 days prior to departure date",
-          "Single occupancy available for $1,200 CAD plus 5% Manitoba tax",
+          "Single occupancy available for $1,200 Canadian plus 5% Manitoba tax",
         ],
       },
       {
         label: "8-Day Trip",
         items: [
-          "$2,000 CAD deposit required at time of booking",
+          "$2,000 Canadian deposit required at time of booking",
           "Remaining amount due 90 days prior to departure date",
-          "Single occupancy available for $1,400 CAD plus 5% Manitoba tax",
+          "Single occupancy available for $1,400 Canadian plus 5% Manitoba tax",
         ],
       },
     ],
     paymentPolicy:
-      "A non-refundable $2,000 CAD deposit is required at time of booking. Once the deposit is received, your spot is confirmed and a detailed itinerary will be emailed to you. Balance in full is due 90 days prior to departure. Fees are based on double occupancy — single rooms are available for the supplement listed above. We accept e-transfer, PayPal (add 3.7%), or bank wire (add $17.50). If the balance is not received by the due date, we will attempt to fill your spot from the waiting list; if the spot is filled, you will receive a credit toward another trip of your choice. Travel and health insurance are highly recommended. Interested in 2028 dates? Contact us to be added to the early-interest list.",
+      "A non-refundable $2,000 Canadian deposit is required at time of booking. Once the deposit is received, your spot is confirmed and a detailed itinerary will be emailed to you. Balance in full is due 90 days prior to departure. Fees are based on double occupancy — single rooms are available for the supplement listed above. We accept e-transfer, PayPal (add 3.7%), or bank wire (add $17.50 Canadian). If the balance is not received by the due date, we will attempt to fill your spot from the waiting list; if the spot is filled, you will receive a credit toward another trip of your choice. Travel and health insurance are highly recommended. Interested in 2028 dates? Contact us to be added to the early-interest list.",
     bookingNotes: [
       {
         title: "Flight Booking Policy",
@@ -416,7 +416,7 @@ const rawTours: Tour[] = [
       { question: "What other Arctic wildlife might I photograph?", answer: "Arctic fox, red fox, cross fox, silver fox, arctic hare, ptarmigan, ermine, snowy owls, wolves, gyrfalcons, and the northern lights when skies are clear." },
       { question: "What gear do I need for Churchill polar bear photography?", answer: "A 300-600mm telephoto, a wide-angle for landscapes and northern lights, two camera bodies, a sturdy tripod, extra batteries, and serious cold-weather clothing for temperatures down to -20°C." },
       { question: "Is this a polar bear photography workshop or a sightseeing tour?", answer: "This is a true photography workshop, not a sightseeing trip. Your licensed guide gives in-field instruction on camera settings, composition, exposure for snow and Arctic light, telephoto technique, and ethical wildlife viewing throughout each session." },
-      { question: "How do I book this Churchill polar bear photography tour?", answer: "Reach out through our contact page to check current availability for October and November departures. A non-refundable $2,000 CAD deposit secures your spot, with the balance due 90 days before departure." },
+      { question: "How do I book this Churchill polar bear photography tour?", answer: "Reach out through our contact page to check current availability for October and November departures. A non-refundable $2,000 Canadian deposit secures your spot, with the balance due 90 days before departure." },
       { question: "What fitness level is required?", answer: "Low-to-medium fitness. You'll take very short walks in snow less than a foot deep, with possible icy conditions. Bathroom breaks are available throughout the day." },
       { question: "How do I get to Churchill?", answer: "Guests fly Calm Air from Winnipeg to Churchill. We reserve seats for guests at a discounted rate and can book your round-trip flights to match your tour dates." },
     ],
@@ -476,8 +476,8 @@ const rawTours: Tour[] = [
       "Warm layered clothing — spring mornings on the water can be cold",
     ],
     pricing: [
-      { label: "2-Day Late April — Ducks, Fighting Swans & Osprey", price: "$985.00", dates: "April 2026", availability: "Full" },
-      { label: "2-Day Late May — Cygnets, Terns & Osprey", price: "$985.00", dates: "May 2026", availability: "Full" },
+      { label: "2-Day Late April — Ducks, Fighting Swans & Osprey", price: "$985.00 Canadian", dates: "April 2026", availability: "Full" },
+      { label: "2-Day Late May — Cygnets, Terns & Osprey", price: "$985.00 Canadian", dates: "May 2026", availability: "Full" },
     ],
     priceIncludes: [
       "Personalized instruction and camera setup for flight and low-level photography",
@@ -554,8 +554,8 @@ const rawTours: Tour[] = [
       "Layered clothing — June temperatures range from 20°C to as low as -3°C",
     ],
     pricing: [
-      { label: "3-Day Moose Photography by Boat", price: "$1,500.00", dates: "June 2027", availability: "Full" },
-      { label: "3-Day Moose Photography by Boat", price: "$1,500.00", dates: "June 16-18, 2027", availability: "Spots Available" },
+      { label: "3-Day Moose Photography by Boat", price: "$1,500.00 Canadian", dates: "June 2027", availability: "Full" },
+      { label: "3-Day Moose Photography by Boat", price: "$1,500.00 Canadian", dates: "June 16-18, 2027", availability: "Spots Available" },
     ],
     priceIncludes: [
       "Light breakfast — yogurt, fruit juice, chilled water, and granola bar",

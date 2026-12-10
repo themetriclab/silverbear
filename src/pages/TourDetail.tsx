@@ -324,7 +324,7 @@ const TourDetail = () => {
                       <p className="text-sm text-muted-foreground mb-3 leading-relaxed">{p.note}</p>
                     )}
                   </div>
-                  {p.availability.toLowerCase() === "full" && (
+                  {tour.slug !== "algonquin-park-wildlife-photography-tour" && p.availability.toLowerCase() === "full" && (
                   <span className="mt-4 inline-block self-start text-sm font-medium tracking-wider uppercase px-3 py-1 rounded-full bg-destructive/10 text-destructive">
                     {p.availability}
                   </span>
