@@ -298,7 +298,7 @@ const TourDetail = () => {
         {/* Pricing & Dates */}
         {tour.pricing && tour.pricing.length > 0 && (
           <motion.section {...fadeUp}>
-            <SectionHeader label="Pricing" title="Available Dates & Rates" />
+            <SectionHeader label="Pricing" title={tour.slug === "polar-bear-photography-tour" ? "2027 Dates & Rates" : "Available Dates & Rates"} />
             {(tour.slug === "loon-photography-tours" || tour.slug === "ontario-waterfowl-photography-tours") && (
               <div className="mt-6 inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-destructive/10 border border-destructive/30 text-destructive text-sm font-medium">
                 <X size={16} />
@@ -340,6 +340,22 @@ const TourDetail = () => {
                 </SpotlightCard>
               ))}
             </div>
+
+            {tour.departureDates && (
+              <div className="mt-16" role="region" aria-label={`${tour.departureDates.year} Tour Dates`}>
+                <SectionHeader label="Departures" title={`${tour.departureDates.year} Tour Dates`} />
+                <div className="grid md:grid-cols-3 gap-4 mt-10">
+                  {tour.departureDates.dates.map((date) => (
+                    <SpotlightCard key={date} className="p-6 relative overflow-hidden">
+                      <div className="relative z-10 flex items-center gap-3">
+                        <Calendar size={16} className="text-primary shrink-0" />
+                        <p className="text-base font-semibold text-foreground">{date}</p>
+                      </div>
+                    </SpotlightCard>
+                  ))}
+                </div>
+              </div>
+            )}
 
             {tour.bookingTerms && tour.bookingTerms.length > 0 && (
               <div className="mt-16">

@@ -79,6 +79,7 @@ export interface Tour {
   whatToExpectItems?: TourItineraryDay[];
   gearTips: string[];
   pricing?: TourPricing[];
+  departureDates?: { year: number; dates: string[] };
   priceIncludes?: string[];
   priceExcludes?: string[];
   paymentPolicy?: string;
@@ -340,6 +341,19 @@ const rawTours: Tour[] = [
       { label: "8-Day Polar Bear Tour", price: "$8,500 CAD / $6,200 USD", dates: "Nov 10-17, 2027", availability: "Available", note: "7 nights accommodation • 7 days of photography (6 full days + 2 half days)" },
       { label: "8-Day Polar Bear Tour", price: "$8,500 CAD / $6,200 USD", dates: "Nov 17-24, 2027", availability: "Available", note: "7 nights accommodation • 7 days of photography (6 full days + 2 half days)" },
     ],
+    departureDates: {
+      year: 2028,
+      dates: [
+        "Oct 9-13, 2028",
+        "Oct 13-18, 2028",
+        "Oct 18-23, 2028",
+        "Oct 23-28, 2028",
+        "Oct 28-Nov 4, 2028",
+        "Nov 4-10, 2028",
+        "Nov 10-16, 2028",
+        "Nov 16-22, 2028",
+      ],
+    },
     priceIncludes: [
       "Private lodge room with 3-piece bath, refrigerator, and individual thermostat",
       "All WMA permits and licenses",
@@ -361,6 +375,7 @@ const rawTours: Tour[] = [
         label: "5-Day Trip",
         items: [
           "$2,000 CAD deposit required at time of booking",
+          "Flight payment due at time of booking.",
           "Remaining amount due 90 days prior to departure date",
           "Single occupancy available for $800 CAD plus 5% Manitoba tax",
         ],
@@ -369,6 +384,7 @@ const rawTours: Tour[] = [
         label: "6-Day Trip",
         items: [
           "$2,000 CAD deposit required at time of booking",
+          "Flight payment due at time of booking.",
           "Remaining amount due 90 days prior to departure date",
           "Single occupancy available for $950 CAD plus 5% Manitoba tax",
         ],
@@ -377,6 +393,7 @@ const rawTours: Tour[] = [
         label: "7-Day Trip",
         items: [
           "$2,000 CAD deposit required at time of booking",
+          "Flight payment due at time of booking.",
           "Remaining amount due 90 days prior to departure date",
           "Single occupancy available for $1,200 CAD plus 5% Manitoba tax",
         ],
@@ -385,13 +402,14 @@ const rawTours: Tour[] = [
         label: "8-Day Trip",
         items: [
           "$2,000 CAD deposit required at time of booking",
+          "Flight payment due at time of booking.",
           "Remaining amount due 90 days prior to departure date",
           "Single occupancy available for $1,400 CAD plus 5% Manitoba tax",
         ],
       },
     ],
     paymentPolicy:
-      "A non-refundable $2,000 CAD deposit is required at time of booking. Once the deposit is received, your spot is confirmed and a detailed itinerary will be emailed to you. Balance in full is due 90 days prior to departure. Fees are based on double occupancy — single rooms are available for the supplement listed above. We accept e-transfer, PayPal (add 3.7%), or bank wire (add $17.50 CAD). If the balance is not received by the due date, we will attempt to fill your spot from the waiting list; if the spot is filled, you will receive a credit toward another trip of your choice. Travel and health insurance are highly recommended. Interested in 2028 dates? Contact us to be added to the early-interest list.",
+      "A non-refundable $2,000 CAD deposit is required at time of booking. Once the deposit is received, your spot is confirmed and a detailed itinerary will be emailed to you. Balance in full is due 90 days prior to departure. Fees are based on double occupancy — single rooms are available for the supplement listed above. We accept e-transfer, PayPal (add 3.7%), or bank wire (add $17.50 CAD). If the balance is not received by the due date, we will attempt to fill your spot from the waiting list; if the spot is filled, you will receive a credit toward another trip of your choice. Travel and health insurance are highly recommended.",
     bookingNotes: [
       {
         title: "Flight Booking Policy",
