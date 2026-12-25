@@ -175,12 +175,12 @@ const Tours = () => {
                   <div className="p-6">
                     <div className="flex items-center gap-2 mb-3">
                       <Calendar size={14} className="text-primary" />
-                      <span className="text-primary text-xs font-medium tracking-wider uppercase">{tour.month}</span>
+                      <span className="text-primary text-base font-semibold tracking-wider uppercase">{tour.month}</span>
                     </div>
-                    <h2 className="text-xl font-display font-semibold text-foreground mb-3 group-hover:text-primary transition-colors">
+                    <h2 className="text-2xl font-display font-semibold text-foreground mb-3 group-hover:text-primary transition-colors">
                       {tour.title}
                     </h2>
-                    <p className="text-muted-foreground text-sm leading-relaxed">
+                    <p className="text-muted-foreground text-base leading-relaxed">
                       {tour.description}
                     </p>
                     <span className="inline-block mt-4 text-primary text-sm font-medium tracking-wider uppercase group-hover:translate-x-1 transition-transform">
@@ -280,16 +280,16 @@ const Tours = () => {
                   className="group block h-full bg-card border border-border rounded-lg p-7 hover:border-primary/40 transition-all duration-500"
                 >
                   <div className="flex flex-wrap items-center gap-x-4 gap-y-2 mb-4">
-                    <h3 className="text-lg font-display font-semibold text-foreground group-hover:text-primary transition-colors">
-                      {tour.title}
-                    </h3>
-                    <span className="inline-flex items-center gap-1.5 text-primary text-xs font-medium tracking-wider uppercase">
-                      <Calendar size={12} />
+                    <span className="inline-flex items-center gap-1.5 text-primary text-base font-semibold tracking-wider uppercase">
+                      <Calendar size={16} />
                       {tour.month}
                     </span>
+                    <h3 className="w-full text-xl font-display font-semibold text-foreground group-hover:text-primary transition-colors">
+                      {tour.title}
+                    </h3>
                   </div>
-                  <p className="text-muted-foreground text-sm leading-relaxed mb-4">{copy.bestFor}</p>
-                  <p className="text-foreground/80 text-sm leading-relaxed mb-5">{copy.planFor}</p>
+                  <p className="text-muted-foreground text-base leading-relaxed mb-4">{copy.bestFor}</p>
+                  <p className="text-foreground/80 text-base leading-relaxed mb-5">{copy.planFor}</p>
                   <div className="flex flex-wrap items-center gap-x-5 gap-y-2 text-xs text-muted-foreground">
                     <span className="inline-flex items-center gap-1.5">
                       <Users size={13} className="text-primary" />

@@ -54,6 +54,10 @@ const ToursSection = () => {
                 </div>
                 <div className="p-8 md:p-10 flex flex-col justify-center">
                   <span className="text-primary text-xs font-medium tracking-[0.25em] uppercase mb-4">Featured Expedition</span>
+                  <div className="flex items-center gap-2 mb-4">
+                    <Calendar size={14} className="text-primary" />
+                    <span className="text-primary text-base font-semibold tracking-wider uppercase">{featured.month}</span>
+                  </div>
                   <h3 className="text-2xl md:text-3xl font-display font-semibold text-foreground mb-4 group-hover:text-primary transition-colors">
                     Churchill Polar Bear Photography Tours
                   </h3>
@@ -61,10 +65,6 @@ const ToursSection = () => {
                     Ground-level polar bear photography in Churchill, Manitoba — the polar bear capital of the world. Small groups of five,
                     a licensed Arctic guide, and the chance to photograph arctic fox, snowy owls and the northern lights.
                   </p>
-                  <div className="flex items-center gap-2 mb-4">
-                    <Calendar size={14} className="text-primary" />
-                    <span className="text-primary text-xs font-medium tracking-wider uppercase">{featured.month}</span>
-                  </div>
                   <span className="text-primary text-sm font-medium tracking-wider uppercase group-hover:translate-x-1 transition-transform inline-block">
                     Explore the Churchill Tour →
                   </span>
@@ -109,12 +109,12 @@ const ToursSection = () => {
                 <div className="p-6">
                   <div className="flex items-center gap-2 mb-3">
                     <Calendar size={14} className="text-primary" />
-                    <span className="text-primary text-xs font-medium tracking-wider uppercase">{tour.month}</span>
+                    <span className="text-primary text-base font-semibold tracking-wider uppercase">{tour.month}</span>
                   </div>
-                  <h3 className="text-xl font-display font-semibold text-foreground mb-3 group-hover:text-primary transition-colors">
+                  <h3 className="text-2xl font-display font-semibold text-foreground mb-3 group-hover:text-primary transition-colors">
                     {tour.title}
                   </h3>
-                  <p className="text-muted-foreground text-sm leading-relaxed">
+                  <p className="text-muted-foreground text-base leading-relaxed">
                     {tour.description}
                   </p>
                   <span className="inline-block mt-4 text-primary text-sm font-medium tracking-wider uppercase group-hover:translate-x-1 transition-transform">

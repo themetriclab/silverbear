@@ -314,8 +314,12 @@ const TourDetail = () => {
                         <Calendar size={14} />
                       </div>
                     </div>
-                    <p className="text-base font-medium text-foreground mb-2">{p.label}</p>
-                    <p className="text-[1.7rem] leading-tight font-display font-bold text-primary mb-2">
+                    <div className="flex items-center gap-2 mb-3">
+                      <Calendar size={16} className="text-primary shrink-0" />
+                      <p className="text-lg font-bold text-foreground">{p.dates}</p>
+                    </div>
+                    <p className="text-lg font-medium text-foreground mb-2">{p.label}</p>
+                    <p className="text-[1.8rem] leading-tight font-display font-bold text-primary mb-2">
                       {p.price.split(/\b(CAD|USD)\b/).map((part, index) =>
                         part === "CAD" || part === "USD" ? (
                           <span key={index} className="text-sm font-body font-semibold">{part}</span>
@@ -324,12 +328,8 @@ const TourDetail = () => {
                         )
                       )}
                     </p>
-                    <div className="flex items-center gap-2 mb-3">
-                      <Calendar size={16} className="text-muted-foreground" />
-                      <p className="text-base font-semibold text-foreground">{p.dates}</p>
-                    </div>
                     {p.note && (
-                      <p className="text-sm text-muted-foreground mb-3 leading-relaxed">{p.note}</p>
+                      <p className="text-base text-muted-foreground mb-3 leading-relaxed">{p.note}</p>
                     )}
                   </div>
                   {(tour.slug === "algonquin-park-wildlife-photography-tour" || p.availability.toLowerCase() === "full") && (
@@ -353,16 +353,16 @@ const TourDetail = () => {
                             <Calendar size={14} />
                           </div>
                         </div>
-                        <p className="text-base font-medium text-foreground mb-2">{date.days}-Day Polar Bear Tour</p>
-                        <p className="text-[1.7rem] leading-tight font-display font-bold text-primary mb-2">
+                        <div className="flex items-center gap-2 mb-3">
+                          <Calendar size={16} className="text-primary shrink-0" />
+                          <p className="text-lg font-bold text-foreground">{date.dates}</p>
+                        </div>
+                        <p className="text-lg font-medium text-foreground mb-2">{date.days}-Day Polar Bear Tour</p>
+                        <p className="text-[1.8rem] leading-tight font-display font-bold text-primary mb-2">
                           {date.price} <span className="text-sm font-body font-semibold">CAD</span>
                           {date.usdPrice && <> / {date.usdPrice} <span className="text-sm font-body font-semibold">USD</span></>}
                         </p>
-                        <div className="flex items-center gap-2 mb-3">
-                          <Calendar size={16} className="text-muted-foreground" />
-                          <p className="text-base font-semibold text-foreground">{date.dates}</p>
-                        </div>
-                        {date.note && <p className="text-sm text-muted-foreground mb-3">{date.note}</p>}
+                        {date.note && <p className="text-base text-muted-foreground mb-3">{date.note}</p>}
                       </div>
                     </SpotlightCard>
                   ))}
