@@ -79,7 +79,7 @@ export interface Tour {
   whatToExpectItems?: TourItineraryDay[];
   gearTips: string[];
   pricing?: TourPricing[];
-  departureDates?: { year: number; dates: { dates: string; days: number; price: string }[] };
+  departureDates?: { year: number; dates: { dates: string; days: number; price: string; note?: string }[] };
   priceIncludes?: string[];
   priceExcludes?: string[];
   paymentPolicy?: string;
@@ -344,14 +344,14 @@ const rawTours: Tour[] = [
     departureDates: {
       year: 2028,
       dates: [
-        { dates: "Oct 9-13, 2028", days: 5, price: "$5,100" },
-        { dates: "Oct 13-18, 2028", days: 6, price: "$6,300" },
-        { dates: "Oct 18-23, 2028", days: 6, price: "$6,300" },
-        { dates: "Oct 23-28, 2028", days: 6, price: "$6,300" },
-        { dates: "Oct 28-Nov 4, 2028", days: 8, price: "$8,900" },
-        { dates: "Nov 4-10, 2028", days: 7, price: "$7,900" },
-        { dates: "Nov 10-16, 2028", days: 7, price: "$7,900" },
-        { dates: "Nov 16-22, 2028", days: 7, price: "$7,900" },
+        { dates: "Oct 9-13, 2028", days: 5, price: "$5,100", note: "4 nights accommodation plus 4 days of photography (3 full days + 2 half days)" },
+        { dates: "Oct 13-18, 2028", days: 6, price: "$6,300", note: "5 nights accommodation plus 5 days of photography (4 full days + 2 half days)" },
+        { dates: "Oct 18-23, 2028", days: 6, price: "$6,300", note: "5 nights accommodation plus 5 days of photography (4 full days + 2 half days)" },
+        { dates: "Oct 23-28, 2028", days: 6, price: "$6,300", note: "5 nights accommodation plus 5 days of photography (4 full days + 2 half days)" },
+        { dates: "Oct 28-Nov 4, 2028", days: 8, price: "$8,900", note: "7 nights accommodation plus 7 days of photography (6 full days + 2 half days)" },
+        { dates: "Nov 4-10, 2028", days: 7, price: "$7,900", note: "6 nights accommodation plus 6 days of photography (5 full days + 2 half days)" },
+        { dates: "Nov 10-16, 2028", days: 7, price: "$7,900", note: "6 nights accommodation plus 6 days of photography (5 full days + 2 half days)" },
+        { dates: "Nov 16-22, 2028", days: 7, price: "$7,900", note: "6 nights accommodation plus 6 days of photography (5 full days + 2 half days)" },
       ],
     },
     priceIncludes: [

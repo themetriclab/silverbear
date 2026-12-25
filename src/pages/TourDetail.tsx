@@ -361,6 +361,7 @@ const TourDetail = () => {
                           <Calendar size={16} className="text-muted-foreground" />
                           <p className="text-base font-semibold text-foreground">{date.dates}</p>
                         </div>
+                        {date.note && <p className="text-sm text-muted-foreground mb-3">{date.note}</p>}
                       </div>
                     </SpotlightCard>
                   ))}
