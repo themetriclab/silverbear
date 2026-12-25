@@ -356,6 +356,7 @@ const TourDetail = () => {
                         <p className="text-base font-medium text-foreground mb-2">{date.days}-Day Polar Bear Tour</p>
                         <p className="text-[1.7rem] leading-tight font-display font-bold text-primary mb-2">
                           {date.price} <span className="text-sm font-body font-semibold">CAD</span>
+                          {date.usdPrice && <> / {date.usdPrice} <span className="text-sm font-body font-semibold">USD</span></>}
                         </p>
                         <div className="flex items-center gap-2 mb-3">
                           <Calendar size={16} className="text-muted-foreground" />

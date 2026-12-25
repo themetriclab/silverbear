@@ -79,7 +79,7 @@ export interface Tour {
   whatToExpectItems?: TourItineraryDay[];
   gearTips: string[];
   pricing?: TourPricing[];
-  departureDates?: { year: number; dates: { dates: string; days: number; price: string; note?: string }[] };
+  departureDates?: { year: number; dates: { dates: string; days: number; price: string; usdPrice?: string; note?: string }[] };
   priceIncludes?: string[];
   priceExcludes?: string[];
   paymentPolicy?: string;
@@ -332,11 +332,11 @@ const rawTours: Tour[] = [
       "Insulated boots, warm winter coat, insulated over-pants, large warm mitts, thin gloves for camera buttons, warm hat, and wool socks (temps range from +2°C to -20°C)",
     ],
     pricing: [
-      { label: "5-Day Polar Bear Tour", price: "$5,100 CAD / $3,655 USD", dates: "Oct 7-11, 2027", availability: "Available", note: "4 nights accommodation • 4 days of photography (3 full days + 2 half days)" },
-      { label: "5-Day Polar Bear Tour", price: "$5,100 CAD / $3,655 USD", dates: "Oct 14-18, 2027", availability: "Available", note: "4 nights accommodation • 4 days of photography (3 full days + 2 half days)" },
-      { label: "6-Day Polar Bear Tour", price: "$6,200 CAD / $4,460 USD", dates: "Oct 18-23, 2027", availability: "Available", note: "5 nights accommodation • 5 days of photography (4 full days + 2 half days)" },
-      { label: "6-Day Polar Bear Tour", price: "$6,200 CAD / $4,460 USD", dates: "Oct 23-28, 2027", availability: "Available", note: "5 nights accommodation • 5 days of photography (4 full days + 2 half days)" },
-      { label: "7-Day Polar Bear Tour", price: "$7,500 CAD / $5,260 USD", dates: "Oct 28-Nov 3, 2027", availability: "Available", note: "6 nights accommodation • 6 days of photography (5 full days + 2 half days)" },
+      { label: "5-Day Polar Bear Tour", price: "$5,100 CAD / $3,575 USD", dates: "Oct 7-11, 2027", availability: "Available", note: "4 nights accommodation • 4 days of photography (3 full days + 2 half days)" },
+      { label: "5-Day Polar Bear Tour", price: "$5,100 CAD / $3,575 USD", dates: "Oct 14-18, 2027", availability: "Available", note: "4 nights accommodation • 4 days of photography (3 full days + 2 half days)" },
+      { label: "6-Day Polar Bear Tour", price: "$6,200 CAD / $4,350 USD", dates: "Oct 18-23, 2027", availability: "Available", note: "5 nights accommodation • 5 days of photography (4 full days + 2 half days)" },
+      { label: "6-Day Polar Bear Tour", price: "$6,200 CAD / $4,350 USD", dates: "Oct 23-28, 2027", availability: "Available", note: "5 nights accommodation • 5 days of photography (4 full days + 2 half days)" },
+      { label: "7-Day Polar Bear Tour", price: "$7,500 CAD / $5,250 USD", dates: "Oct 28-Nov 3, 2027", availability: "Available", note: "6 nights accommodation • 6 days of photography (5 full days + 2 half days)" },
       { label: "8-Day Polar Bear Tour", price: "$8,500 CAD / $5,950 USD", dates: "Nov 3-10, 2027", availability: "Available", note: "7 nights accommodation • 7 days of photography (6 full days + 2 half days)" },
       { label: "8-Day Polar Bear Tour", price: "$8,500 CAD / $5,950 USD", dates: "Nov 10-17, 2027", availability: "Available", note: "7 nights accommodation • 7 days of photography (6 full days + 2 half days)" },
       { label: "8-Day Polar Bear Tour", price: "$8,500 CAD / $5,950 USD", dates: "Nov 17-24, 2027", availability: "Available", note: "7 nights accommodation • 7 days of photography (6 full days + 2 half days)" },
@@ -344,14 +344,14 @@ const rawTours: Tour[] = [
     departureDates: {
       year: 2028,
       dates: [
-        { dates: "Oct 9-13, 2028", days: 5, price: "$5,100", note: "4 nights accommodation plus 4 days of photography (3 full days + 2 half days)" },
+        { dates: "Oct 9-13, 2028", days: 5, price: "$5,100", usdPrice: "$3,575", note: "4 nights accommodation plus 4 days of photography (3 full days + 2 half days)" },
         { dates: "Oct 13-18, 2028", days: 6, price: "$6,300", note: "5 nights accommodation plus 5 days of photography (4 full days + 2 half days)" },
         { dates: "Oct 18-23, 2028", days: 6, price: "$6,300", note: "5 nights accommodation plus 5 days of photography (4 full days + 2 half days)" },
         { dates: "Oct 23-28, 2028", days: 6, price: "$6,300", note: "5 nights accommodation plus 5 days of photography (4 full days + 2 half days)" },
-        { dates: "Oct 28-Nov 4, 2028", days: 8, price: "$8,900", note: "7 nights accommodation plus 7 days of photography (6 full days + 2 half days)" },
-        { dates: "Nov 4-10, 2028", days: 7, price: "$7,900", note: "6 nights accommodation plus 6 days of photography (5 full days + 2 half days)" },
-        { dates: "Nov 10-16, 2028", days: 7, price: "$7,900", note: "6 nights accommodation plus 6 days of photography (5 full days + 2 half days)" },
-        { dates: "Nov 16-22, 2028", days: 7, price: "$7,900", note: "6 nights accommodation plus 6 days of photography (5 full days + 2 half days)" },
+        { dates: "Oct 28-Nov 4, 2028", days: 8, price: "$8,900", usdPrice: "$6,225", note: "7 nights accommodation plus 7 days of photography (6 full days + 2 half days)" },
+        { dates: "Nov 4-10, 2028", days: 7, price: "$7,900", usdPrice: "$5,525", note: "6 nights accommodation plus 6 days of photography (5 full days + 2 half days)" },
+        { dates: "Nov 10-16, 2028", days: 7, price: "$7,900", usdPrice: "$5,525", note: "6 nights accommodation plus 6 days of photography (5 full days + 2 half days)" },
+        { dates: "Nov 16-22, 2028", days: 7, price: "$7,900", usdPrice: "$5,525", note: "6 nights accommodation plus 6 days of photography (5 full days + 2 half days)" },
       ],
     },
     priceIncludes: [
