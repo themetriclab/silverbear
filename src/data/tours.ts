@@ -79,7 +79,7 @@ export interface Tour {
   whatToExpectItems?: TourItineraryDay[];
   gearTips: string[];
   pricing?: TourPricing[];
-  departureDates?: { year: number; dates: string[] };
+  departureDates?: { year: number; dates: { dates: string; days: number; price: string }[] };
   priceIncludes?: string[];
   priceExcludes?: string[];
   paymentPolicy?: string;
@@ -344,14 +344,14 @@ const rawTours: Tour[] = [
     departureDates: {
       year: 2028,
       dates: [
-        "Oct 9-13, 2028",
-        "Oct 13-18, 2028",
-        "Oct 18-23, 2028",
-        "Oct 23-28, 2028",
-        "Oct 28-Nov 4, 2028",
-        "Nov 4-10, 2028",
-        "Nov 10-16, 2028",
-        "Nov 16-22, 2028",
+        { dates: "Oct 9-13, 2028", days: 5, price: "$5,100" },
+        { dates: "Oct 13-18, 2028", days: 6, price: "$6,300" },
+        { dates: "Oct 18-23, 2028", days: 6, price: "$6,300" },
+        { dates: "Oct 23-28, 2028", days: 6, price: "$6,300" },
+        { dates: "Oct 28-Nov 4, 2028", days: 8, price: "$8,900" },
+        { dates: "Nov 4-10, 2028", days: 7, price: "$7,900" },
+        { dates: "Nov 10-16, 2028", days: 7, price: "$7,900" },
+        { dates: "Nov 16-22, 2028", days: 7, price: "$7,900" },
       ],
     },
     priceIncludes: [

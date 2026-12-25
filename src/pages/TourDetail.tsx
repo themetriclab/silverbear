@@ -343,13 +343,24 @@ const TourDetail = () => {
 
             {tour.departureDates && (
               <div className="mt-16" role="region" aria-label={`${tour.departureDates.year} Tour Dates`}>
-                <SectionHeader label="Departures" title={`${tour.departureDates.year} Tour Dates`} />
+                <SectionHeader label="Pricing" title={`${tour.departureDates.year} Dates & Rates`} />
                 <div className="grid md:grid-cols-3 gap-4 mt-10">
                   {tour.departureDates.dates.map((date) => (
-                    <SpotlightCard key={date} className="p-6 relative overflow-hidden">
-                      <div className="relative z-10 flex items-center gap-3">
-                        <Calendar size={16} className="text-primary shrink-0" />
-                        <p className="text-base font-semibold text-foreground">{date}</p>
+                    <SpotlightCard key={date.dates} className="p-6 flex flex-col relative overflow-hidden">
+                      <div className="relative z-10 flex-1">
+                        <div className="flex items-center gap-2 mb-3">
+                          <div className="flex items-center justify-center w-7 h-7 rounded-full bg-primary/10 text-primary">
+                            <Calendar size={14} />
+                          </div>
+                        </div>
+                        <p className="text-base font-medium text-foreground mb-2">{date.days}-Day Polar Bear Tour</p>
+                        <p className="text-[1.7rem] leading-tight font-display font-bold text-primary mb-2">
+                          {date.price} <span className="text-sm font-body font-semibold">CAD</span>
+                        </p>
+                        <div className="flex items-center gap-2 mb-3">
+                          <Calendar size={16} className="text-muted-foreground" />
+                          <p className="text-base font-semibold text-foreground">{date.dates}</p>
+                        </div>
                       </div>
                     </SpotlightCard>
                   ))}
